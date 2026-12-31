@@ -537,6 +537,8 @@ GET /health returns ok
 
 The temporary repository was then removed without affecting my actual internship project.
 
+![notes-output](notes-output_day2.png)
+
 ### 8. What I learned
 
 Through this exercise, I understood the basic Git workflow used when working collaboratively:
