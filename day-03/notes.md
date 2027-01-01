@@ -639,6 +639,8 @@ Success rate:
 440 / 500 * 100 = 88%
 ```
 
+![notes-output](notes-output_day3.png)
+
 ---
 
 ## 9. DevOps Relevance
